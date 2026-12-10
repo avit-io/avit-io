@@ -36,8 +36,8 @@
 
 (define (banner file theme)
   (with-output-to-file file #:exists (quote truncate)
-    (λ () (display (svg dots W H #:theme theme #:label "alvise vitturi — type theory in agda and racket"
-                        #:extra (λ (ink) (format "<g fill=\"~a\">\n<text x=\"72\" y=\"168\" font-family=\"serif\" font-size=\"64\" letter-spacing=\"2\">alvise vitturi</text>\n<text x=\"74\" y=\"212\" font-family=\"monospace\" font-size=\"16\" letter-spacing=\"4\" opacity=\"0.7\">TYPE THEORY · AGDA · RACKET</text>\n</g>\n" ink)))))))
+    (λ () (display (svg dots W H #:theme theme #:label "alvise vitturi — type theory in agda, racket and emacs lisp"
+                        #:extra (λ (ink) (format "<g fill=\"~a\">\n<text x=\"72\" y=\"168\" font-family=\"serif\" font-size=\"64\" letter-spacing=\"2\">alvise vitturi</text>\n<text x=\"74\" y=\"212\" font-family=\"monospace\" font-size=\"16\" letter-spacing=\"4\" opacity=\"0.7\">TYPE THEORY · AGDA · RACKET · EMACS LISP</text>\n</g>\n" ink)))))))
 
 (banner "banner-light.svg" ocra-light)                   ; Ocra: nero on ocra-pastello
 (banner "banner-dark.svg" ocra-dark)                     ; Ocra: ocra on nero
