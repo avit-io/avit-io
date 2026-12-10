@@ -14,31 +14,38 @@
       ("02" "henql" "typed promql dsl: the type checker is your linter" "prometea")
       ("03" "loqeul" "total query algebra unifying logql & elastic, correct optimizer")
       ("04" "agdovana" "formally verified prometheus alerts → yaml" "prometea")
-      ("05" "penelope" "verifiable grafana dashboards, panels & layout proven" "henql · loqeul"))
-     ("racket · bottega"
-      ("06" "bottega" "a total mltt core in racket, pie-style: Π, Σ, ≡, refl by computation")
-      ("07" "disegno" "#lang disegno: dagger pipelines declared, not run" "bottega")
-      ("08" "prospettiva" "#lang prospettiva: one model, many environments, nix" "bottega")
-      ("09" "affresco" "#lang affresco: the elm architecture, total, server-side" "bottega")
-      ("10" "puntini" "a stippling engine after sicp's picture language: these images"))
+      ("05" "semeion" "the geometry of a signal: its faithful chart is a theorem")
+      ("06" "penelope" "verifiable grafana dashboards, panels & layout proven" "henql · loqeul"))
+     ("emacs lisp · bottega"
+      ("07" "bottega" "a total dependently typed language in emacs lisp, pie-style")
+      ("08" "scalpello" "an emacs whose commands and apps are written in bottega" "bottega")
+      ("09" "intonaco" "emacs as one wants it, ready for nix, with a book that explains it")
+      ("10" "sinopia" "emacs lisp by its ways in and out: the laws are the tests"))
+     ("racket · scheme"
+      ("11" "garzoncello" "sicp by degrees, in italian: up to the doors of bottega")
+      ("12" "disegno" "a total language for ci/cd, in chez scheme: plans, not runs")
+      ("13" "puntini" "a stippling engine after sicp's picture language: these images"))
      ("agda · substrate"
-      ("11" "janus" "agda↔haskell ffi bridge: decode ∘ encode ≡ id, proven closed")
-      ("12" "cardea" "service config as a monotone map over a lattice of env-vars")
-      ("13" "ibisfs" "a filesystem as a lattice, not a hierarchy" "janus")
-      ("14" "gallicinium" "server-side elm in agda: the model never leaves the server" "janus")
-      ("15" "efesta" "type-indexed, deferred-execution dagger sdk" "janus")
-      ("16" "dagger_gleam" "the same idea in gleam: pipelines as typed data")
-      ("17" "piforge" "nix toolchains for agda, haskell, elm, gleam & latex, prebuilt")))
-    (writing "writing" "essays, a compendium, and a blog with live agda and racket."
+      ("14" "janus" "agda↔haskell ffi bridge: decode ∘ encode ≡ id, proven closed")
+      ("15" "insaturo" "a spec is a concept with a hole; closing it is a theorem")
+      ("16" "cardea" "service config as a monotone map over a lattice of env-vars")
+      ("17" "ibisfs" "a filesystem as a lattice, not a hierarchy" "janus")
+      ("18" "gallicinium" "server-side elm in agda: the model never leaves the server" "janus")
+      ("19" "efesta" "type-indexed, deferred-execution dagger sdk" "janus")
+      ("20" "dagger_gleam" "the same idea in gleam: pipelines as typed data")
+      ("21" "piforge" "nix toolchains for agda, haskell, elm, gleam & latex, prebuilt")))
+    (writing "writing" "essays, a compendium, two books, and a blog with live code."
      ("words"
       ("·" "copula" "deriving HoTT's univalence from the meaning of judgement")
       ("·" "vfpia" "\"prova o taci\": a latex compendium to stump's vfp in agda")
+      ("·" "garzoncello" "sicp by degrees, in italian, with the examples in racket")
+      ("·" "intonaco" "\"sotto l'intonaco\": emacs explained, every example evaluated")
       ("·" "blog" "avit-io.github.io: essays, eval/apply, bottega")))
     (stack "stack" "what the work is made of."
      ("tools"
-      ("·" "languages" "agda · racket / scheme · haskell (ffi / malonzo) · gleam")
+      ("·" "languages" "agda · racket / scheme · emacs lisp · haskell (ffi) · gleam")
       ("·" "foundations" "type theory · HoTT / univalence · sicp · lattices & orders")
-      ("·" "tooling" "nix / nixos · dagger.io · latex (classicthesis)")
+      ("·" "tooling" "nix / nixos · emacs · dagger.io · latex (classicthesis)")
       ("·" "domain" "prometheus · loki · elastic · grafana, formally verified")))))
 
 ;; Ocra: paper, ink, the names, the muted ink
